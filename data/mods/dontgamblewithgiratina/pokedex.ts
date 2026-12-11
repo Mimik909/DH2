@@ -1177,7 +1177,7 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 		chessPiece: true,
 		gender: "M",
 		baseStats: {hp: 60, atk: 90, def: 70, spa: 90, spd: 70, spe: 130},
-		abilities: {0: "Checkmate", H: "Skill Link"},
+		abilities: {0: "Checkmate", H: "Adaptability"},
 		weightkg: 10.0,
 		color: "Pink",
 		eggGroups: ["Human-Like"],
